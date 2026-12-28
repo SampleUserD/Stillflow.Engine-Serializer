@@ -55,6 +55,7 @@ console.log(store.meta.get('main')?.label) // 'Clicks'
 
 
 | Export | Signature | Description |
+| --- | --- | --- |
 | `serialize` | `<T>(value: T) => Serialized<T>` |	Recursively converts a live value or collection into a plain DTO snapshot, omitting functions. |
 | `deserialize` | `<T>(target: T, snapshot: Serialized<T>) => T` | Recursively hydrates snapshot in place into target (supports objects, arrays, `Map`, and `.deserialize()`). |
 | `Serialized<T>` | Utility Type | Type-level mapper transforming `Map`, arrays, `Serializable<U>`, and objects into method-free DTO shapes. |
